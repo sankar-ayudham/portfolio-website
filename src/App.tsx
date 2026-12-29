@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { motion } from "framer-motion";
 import {
-  ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight, Github,
+  ArrowDown, ArrowDownRight, ArrowUpRight, Github,
   Linkedin, Mail, Menu, X, Code2, Database, Server, Layers3,
-  MapPin, GraduationCap, ExternalLink, Terminal, Sparkles
+  MapPin, GraduationCap, ExternalLink
 } from "lucide-react";
 
 type Project = {
@@ -23,8 +23,8 @@ const projects: Project[] = [
     number: "01",
     name: "FastAPI E-Commerce Backend",
     category: "BACKEND ENGINEERING",
-    description: "An asynchronous commerce API with distinct layers for request handling, business logic, transactions, and persistence.",
-    detail: "Includes JWT access and refresh tokens, role-based access, product moderation, checkout and stock validation, Stripe PaymentIntents and webhook verification, Redis caching, Celery workers, RabbitMQ, and AI-assisted shopping features.",
+    description: "A Python API project exploring the backend foundations of an e-commerce application.",
+    detail: "The project brings together API development, persistence, authentication, and supporting services. See the repository for implementation details and setup instructions.",
     stack: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "Redis", "Celery", "RabbitMQ", "Docker"],
     github: "https://github.com/sankar-ayudham/fastapi-ecommerce-backend",
     featured: true,
@@ -33,8 +33,8 @@ const projects: Project[] = [
     number: "02",
     name: "TaskPilot",
     category: "FULL-STACK APPLICATION",
-    description: "A task management application focused on authenticated, private task workflows.",
-    detail: "The FastAPI backend exposes protected task endpoints. JWT bearer authentication and user-specific ownership checks keep each account's tasks private. PostgreSQL, SQLAlchemy, and Alembic support persistence and schema changes.",
+    description: "A task management application built around authenticated, user-specific task workflows.",
+    detail: "The project combines a FastAPI backend with a React client, PostgreSQL persistence, JWT authentication, and Alembic database migrations.",
     stack: ["Python", "FastAPI", "React", "PostgreSQL", "SQLAlchemy", "JWT", "Alembic"],
     github: "https://github.com/sankar-ayudham/TaskPilot",
   },
@@ -42,8 +42,8 @@ const projects: Project[] = [
     number: "03",
     name: "AI Job Portal",
     category: "AI · FULL-STACK",
-    description: "A hiring platform connecting candidate and recruiter workflows with AI-assisted resume feedback.",
-    detail: "Candidate and recruiter experiences include job management, application tracking, PDF resume storage, resume-to-job matching, and LLM-assisted resume bullet generation. The application uses a React client and Node/Express API backed by MongoDB.",
+    description: "A hiring platform connecting candidate and recruiter workflows with AI-assisted resume tools.",
+    detail: "The application includes candidate and recruiter experiences, job and application workflows, resume handling, and AI-assisted resume feedback. It uses a React client and Node/Express API backed by MongoDB.",
     stack: ["React", "Node.js", "Express", "MongoDB", "JWT", "Groq API", "Cloudinary"],
     github: "https://github.com/sankar-ayudham/ai-job-portal",
     demo: "https://ai-job-portal-xi.vercel.app/",
@@ -54,18 +54,18 @@ const projects: Project[] = [
     name: "JourneyPilot",
     category: "AI · FULL-STACK",
     description: "An AI travel planner that turns trip preferences into structured itineraries and budget breakdowns.",
-    detail: "Built with a React client and Express API, the application uses Gemini for itinerary generation, MongoDB for saved trips, and JWT-based authentication. Its planning output emphasizes logical daily routes, local transit suggestions, and itemized costs in INR.",
+    detail: "Built with a React client and Express API, the application uses Gemini for itinerary generation and MongoDB for saved trip data. Its planning output includes day-by-day suggestions and itemized costs in INR.",
     stack: ["React", "Node.js", "Express", "MongoDB", "Gemini API", "JWT"],
     github: "https://github.com/sankar-ayudham/AI-TRAVEL-PLANNER",
     demo: "https://journey-pilot.vercel.app/",
   },
   {
     number: "05",
-    name: "Face Gender Recognition",
+    name: "Face Recognition",
     category: "COMPUTER VISION",
-    description: "A Flask web application that detects faces and classifies them using a PCA + SVM pipeline.",
-    detail: "The documented workflow detects faces with Haar Cascade, converts and normalizes image regions, extracts features using PCA (Eigenfaces), and applies an SVM classifier. The repository also includes saved model artifacts and example application screenshots.",
-    stack: ["Python", "OpenCV", "PCA", "SVM", "Scikit-learn", "Flask"],
+    description: "A Python computer-vision project exploring face detection and classification.",
+    detail: "The repository documents an image-processing workflow using OpenCV with PCA and SVM techniques, exposed through a Flask application.",
+    stack: ["Python", "OpenCV", "PCA", "SVM", "Flask"],
     github: "https://github.com/sankar-ayudham/faceRecognitionProject",
   },
 ];
@@ -97,10 +97,10 @@ function App() {
         <a className="brand" href="#top" onClick={closeMenu} aria-label="Sankar Ayudham home">
           <span className="brand-mark">SA</span><span>SANKAR AYUDHAM<span className="brand-dot">.</span></span>
         </a>
-        <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close navigation" : "Open navigation"}>
+        <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label={menuOpen ? "Close navigation" : "Open navigation"} aria-expanded={menuOpen} aria-controls="primary-navigation">
           {menuOpen ? <X size={21} /> : <Menu size={21} />}
         </button>
-        <nav className={menuOpen ? "nav-links nav-open" : "nav-links"}>
+        <nav id="primary-navigation" className={menuOpen ? "nav-links nav-open" : "nav-links"} aria-label="Main navigation">
           {[["About", "#about"], ["Work", "#work"], ["Stack", "#stack"], ["Contact", "#contact"]].map(([label, href]) =>
             <a key={label} href={href} onClick={closeMenu}>{label}</a>
           )}
