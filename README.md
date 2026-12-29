@@ -1,23 +1,48 @@
-# 👨‍💻 Sankar Ayudham - Personal Portfolio
+# Sankar Ayudham — Portfolio
 
-Welcome to my personal portfolio website! This site showcases my journey as a **Full Stack Developer** and **Machine Learning Enthusiast**, featuring my projects in the MERN stack and Python.
+A responsive personal portfolio built with React, TypeScript, Vite, Framer Motion, and Lucide React.
 
-## 🚀 Live Demo
-**[Click Here to View Portfolio](https://sankar-portfolio-website.netlify.app/)**
+## Run locally
 
-## ✨ Features
-* **Modern UI:** Dark mode aesthetics with neon accents.
-* **Responsive Design:** Fully optimized for desktop, tablet, and mobile.
-* **Interactive Elements:** Smooth scrolling, typewriter effects, and hover animations.
-* **Project Showcase:** Highlighted projects with direct GitHub links.
+Requirements: Node.js 20.19+ or 22.12+.
 
-## 🛠️ Built With
-* **Frontend:** HTML5, CSS3, JavaScript (Vanilla)
-* **Styling:** Custom CSS (No external CSS frameworks)
-* **Icons:** FontAwesome
-* **Fonts:** Google Fonts (Poppins & Space Grotesk)
+```bash
+npm install
+npm run dev
+```
 
-## 📬 Contact
-Feel free to reach out to me for collaborations or job opportunities!
-* **Email:** [2200031017cser@gmail.com](mailto:2200031017cser@gmail.com)
-* **LinkedIn:** [Sankar Ayudham](https://www.linkedin.com/in/ayudhamsankar)
+Open the local URL printed by Vite.
+
+## Production build
+
+```bash
+npm run build
+npm run preview
+```
+
+Vite writes the production site to `dist/`.
+
+## Deploy to Vercel
+
+Import this repository into Vercel and use:
+
+- Framework preset: Vite
+- Build command: `npm run build`
+- Output directory: `dist`
+- Root directory: repository root
+
+No environment variables are required for the portfolio itself.
+
+## Project links
+
+- [FastAPI E-Commerce Backend](https://github.com/sankar-ayudham/fastapi-ecommerce-backend)
+- [TaskPilot](https://github.com/sankar-ayudham/TaskPilot)
+- [AI Job Portal](https://github.com/sankar-ayudham/ai-job-portal)
+- [JourneyPilot](https://github.com/sankar-ayudham/AI-TRAVEL-PLANNER)
+- [Face Recognition](https://github.com/sankar-ayudham/faceRecognitionProject)
+
+## Contact
+
+- Email: [ayudhamsankar@gmail.com](mailto:ayudhamsankar@gmail.com)
+- [LinkedIn](https://www.linkedin.com/in/ayudhamsankar/)
+- [GitHub](https://github.com/sankar-ayudham)
